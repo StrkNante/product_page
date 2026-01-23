@@ -1,0 +1,202 @@
+.attribution {
+  font-size: 12px;
+  text-align: center;
+  margin: 20px 0 10rem;
+}
+
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
+
+:root {
+  --Green-500: hsl(158, 36%, 37%);
+  --Green-700: hsl(158, 42%, 18%);
+  --Black: hsl(212, 21%, 14%);
+  --Grey: hsl(228, 12%, 48%);
+  --Cream: hsl(30, 38%, 92%);
+  --White: hsl(0, 0%, 100%);
+  --Montserrat: "Montserrat","serif","Arial";
+  --Figtree: "Figtree", serif, Arial;
+  --Fraunces: "Fraunces", "Times", Arial;
+
+}
+
+*,
+*::after,
+*::before {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Times New Roman', Times, serif, Arial;
+}
+
+html {
+    font-size: 14px;
+
+}
+
+body {
+    width: 100dvw;
+    padding-top: 75px;
+
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: center;
+    background-color: var(--Cream);
+}
+
+main {
+  min-width: 20rem;
+  width: 95dvw;
+  max-width: 400px;
+  border-radius: 15px 15px;
+  margin: 0 auto;
+  display: flex;
+  flex-flow: column nowrap;
+  gap: 1rem;
+  background-color: white;
+}
+
+
+
+section.top img {
+  width: 100%;
+  object-fit: cover;
+  border-radius: 15px 15px 0 0;
+
+}
+
+section:not(section.top){
+  padding: 0 2.3rem;
+}
+
+section.mid p.product-type {
+  color: var(--Grey);
+  margin: 1rem 0 0;
+  font-size: 1rem;
+  font-family: var(--Figtree);
+  font-weight: 400;
+  letter-spacing: 0.3rem;
+  text-transform: uppercase;
+
+}
+
+section.mid h1 {
+  color: var(--Black);
+  line-height: 2.3rem;
+  font-size: 2.3rem;
+  font-weight: 700;
+  font-family: var(--Fraunces);
+  margin: 1.8rem 0;
+
+}
+
+section.mid p.product-description {
+  color: var(--Grey);
+  font-size: 1.1rem;
+  font-family: var(--Montserrat);
+  font-weight: 500;  
+
+}
+
+section.bottom h2{
+  display: inline-block;
+  font-size: 2.4rem;
+  margin-right: 1rem;
+  vertical-align: middle;
+  color: var(--Green-500);
+  font-family: var(--Fraunces)
+
+}
+
+section.bottom span.product-price-promotion  {
+  text-decoration: line-through;
+  color: var(--Grey);
+  font-family: var(--Fraunces);
+
+}
+
+section.bottom button {
+  display: block;
+  width: 100%;
+  background-color: var(--Green-500);
+  padding: 1rem;
+  font-size: 1rem;
+  font-weight: 700;
+  font-family: var(--Montserrat);
+  color: white;
+  outline: none;
+  border: none;
+  border-radius: 0.5rem;
+  margin: 1rem 0 2rem;
+}
+
+
+section.bottom button span {
+  display: inline-block;
+  vertical-align: top;
+  padding-right: 5px;
+}
+
+
+@media screen and (min-width: 768px) {
+  img.img-mobile {
+    display: none !important;
+  }
+
+  img.img-desktop {
+    display: block;
+    object-fit: cover !important;
+    width: 100% !important;
+    border-radius: 15px 0 0 15px !important;
+  }
+
+  html {
+    font-size: 14px;
+  }
+
+  body {
+    padding-top: 0;
+    display: flex;
+    justify-content: center;
+    flex-flow: column nowrap;
+    height: 100dvh;
+    width: 100dvw;
+
+  }
+
+  .attribution {
+    margin: 10px auto;
+    font-size: 16px;
+  }
+
+  main {
+    display: grid;
+    max-width: 600px;
+    grid-template-columns: minmax(20rem, 20rem) 1fr;
+    gap: 0;
+  }
+
+  section.top {
+    grid-column: 1/2;
+    grid-row: 1 / span 2;
+    padding: 0;
+    margin: 0;
+    overflow: hidden;
+
+  }
+  section.mid p.product-type {
+    padding-top: 1rem;
+  }
+
+  section.bottom button {
+    margin: 1.5rem 0 0;
+    transition: background-color 0.3s ease;
+  }
+
+  section.bottom button:hover {
+    background-color: var(--Green-700);
+    cursor: pointer;
+  }
+
+}
